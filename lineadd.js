@@ -17,11 +17,11 @@
   const ITEMS = {
     lineoa: { name: "LINE 官方", app: "LINE", url: "https://line.me/R/ti/p/@963zmrfw", id: "@963zmrfw", qr: "media/qr-lineoa.svg" },
     line: { name: "LINE 社群", app: "LINE", url: "https://line.me/ti/g2/FXj0yahd04U4JecSoC4uPInXiqhLulqdCl54Ag", qr: "media/qr-line.svg" },
-    dc: { name: "Discord 群組", app: "Discord", url: "https://discord.gg/gKDYsUgrx", qr: "media/qr-dc.svg" }
+    dc: { name: "Discord 群組", app: "Discord", url: "https://discord.gg/WRhBYPVrcr", qr: "media/qr-dc.svg" }
   };
   ITEMS.lineoa.intent = lineIntent("ti/p/@963zmrfw", ITEMS.lineoa.url);
   ITEMS.line.intent = lineIntent("ti/g2/FXj0yahd04U4JecSoC4uPInXiqhLulqdCl54Ag", ITEMS.line.url);
-  ITEMS.dc.intent = `intent://discord.gg/gKDYsUgrx#Intent;scheme=https;action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;package=com.discord;S.browser_fallback_url=${enc(ITEMS.dc.url)};end`;
+  ITEMS.dc.intent = `intent://discord.gg/WRhBYPVrcr#Intent;scheme=https;action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;package=com.discord;S.browser_fallback_url=${enc(ITEMS.dc.url)};end`;
   window.SN_LINE = ITEMS;
   const ua = navigator.userAgent;
   const ios = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
