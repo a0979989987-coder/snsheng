@@ -46,6 +46,9 @@
 .pane h2 { margin-bottom: 12px; }
 .ex-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .ex { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 22px 10px; text-align: center; }
+/* 12/12 暫時藏起來的交易所（join.js 的 OFF）；只剩一家時那張卡佔滿一排 */
+.ex[hidden] { display: none; }
+.ex-grid:has(.ex[hidden]) { grid-template-columns: 1fr; max-width: 320px; margin: 0 auto; }
 .ex img { width: 64px; height: 64px; border-radius: 16px; }
 .ex b { font-size: 18px; font-weight: 500; }
 .ex .stamp { position: absolute; right: 10px; top: 10px; opacity: 0; }

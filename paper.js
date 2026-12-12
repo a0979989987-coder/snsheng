@@ -6,7 +6,7 @@
   const LINKS = {
     lineoa: "https://line.me/R/ti/p/@963zmrfw",
     line: "https://line.me/ti/g2/FXj0yahd04U4JecSoC4uPInXiqhLulqdCl54Ag",
-    dc: "https://discord.gg/WRhBYPVrcr",
+    dc: "https://discord.gg/hRuVgWVkGG",
     ig: "https://www.instagram.com/btcfly/",
     threads: "https://www.threads.com/@ox.trading.ai",
     yt: "https://www.youtube.com/@snsheng"

@@ -7,6 +7,10 @@
     bingx: { name: "BingX", url: "https://bingxzone.com/invite/QCM2IQ", logo: "../media/ex/bingx.png" }
   };
   const $ = id => document.getElementById(id);
+  // 12/12 永盛：「把 Bitget 交易所的連結從網站註冊先暫時移除」→ 先藏起來；要恢復把這行改成 []
+  const OFF = ["bitget"];
+  OFF.forEach(k => document.querySelectorAll(`.ex[data-ex="${k}"]`).forEach(b => { b.hidden = true; }));
+  if (OFF.length) { const m = document.querySelector("#p1 .muted"); if (m) m.textContent = "目前先用 BingX 註冊。"; }
   const KEY = "sn-join";
   let ex = "";
   // 黑卡跟著手指傾斜；沒人碰的時候自己慢慢晃，流光跟著角度走（跟 OX 會員首頁同一套）
